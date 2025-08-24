@@ -1,2 +1,3 @@
 SERIAL_DRIVER = usart
 UARTENABLE = yes
+BOOTLOADER = stm32-dfu
